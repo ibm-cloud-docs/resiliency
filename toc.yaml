@@ -81,6 +81,7 @@ toc:
           - bcdr-services-that-help.md
           - bcdr-how-ibm-cloud-drs.md
       - cyberresiliency-plan.md
+      - restore-testing.md
   - navgroup:
       id: howto
       topics:
