@@ -2,7 +2,7 @@
 
 copyright:
    years: 2020, 2026
-lastupdated: "2026-05-01"
+lastupdated: "2026-11-06"
 
 keywords: resiliency, DR, high availability, disaster recovery, disaster recovery plan, disaster event, zero downtime, workloads, failover, failover design, network resiliency, recovery time objective, recovery point objective
 
@@ -17,6 +17,7 @@ subcollection: resiliency
 {: #resiliency}
 
 Follow best practices for resiliency on {{site.data.keyword.cloud_notm}} to help ensure that your workloads are highly available and that you can recover from a disaster.
+{: shortdesc}
 
 ## Have a plan
 {: #have-a-plan}
@@ -31,7 +32,7 @@ When you create a disaster recovery plan, make sure that your organization endor
 ## Balance capacity across zones
 {: #balance-across-zones}
 
-Deploying workloads to operate across multiple availability zones in a region will increase availability - but be wary of zonal imbalances, particlularly when using VPC Virtual Server Instances (VSIs). Ensure that your workloads are spread, so that should a zone fail, they will continue to run but also ensure that they have enough capacity to run as normal across the remaining zones. Taking a best practice approach of deploying across three zones, this would means designing in approximately 17% VPC VSI capacity overhead into each zone, to make up for the 33% of capacity lost in the event of a zonal outage.
+Deploying workloads across multiple availability zones in a region increases availability—but be wary of zonal imbalances, particularly when you use {{site.data.keyword.vsi_is_full}}s (VSIs). Ensure that your workloads are spread across zones so that if a zone fails, they continue to run. Also ensure that the remaining zones have enough capacity to handle the full workload. When you deploy across three zones, design in approximately 17% extra VSI capacity per zone to compensate for the 33% capacity loss that occurs during a zonal outage.
 
 ## Understand what qualifies as a disaster
 {: #be-clear-what-constitues-a-disaster}
